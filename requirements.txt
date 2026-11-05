@@ -1,0 +1,7 @@
+# Core (training, evaluation, perception-input graph construction)
+torch
+dgl
+numpy
+# Only for waymo_to_graphs.py (reading WOPD tfrecords); install the waymo-open-dataset
+# package build that matches your TensorFlow version and WOPD v1.4.x
+# tensorflow
